@@ -1,0 +1,18 @@
+.pai {
+    color: red;/*Deixa a cor do texto vermelha*/
+    font-size: 50px;/*Deixa a fonte maior*/
+    font-weight: lighter;/*Deixa a fonte mais fina*/
+    font-style: italic;/*Deixa a fonte em itálico*/
+    text-shadow: 2px 2px 5px blue;/*Adiciona uma sombra azul ao texto*/
+}
+
+
+
+.filho
+{line-height: 1.5;/*Aumenta o espaçamento entre as linhas*/
+letter-spacing: 2px;/*Aumenta o espaçamento entre as letras*/
+text-decoration: underline;/*Adiciona um sublinhado ao texto*/
+word-spacing: 4px;/*Aumenta o espaçamento entre as palavras*/
+text-transform: uppercase;/*Deixa o texto em maiúsculas*/
+text-align: center;/*Centraliza o texto*/
+}

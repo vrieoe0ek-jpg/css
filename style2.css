@@ -1,0 +1,12 @@
+*{box-sizing: border-box;}box-sizing: border-box a todos os elementos da página. Isso significa que o tamanho total de um elemento incluirá o conteúdo, o preenchimento e a borda, facilitando o controle do layout e evitando que os elementos ultrapassem suas dimensões definidas.*/ 
+
+
+.oxi{
+    color: red;
+    font-size: 50px;
+    padding: 20px 30px 20px 30px;/*Adiciona um preenchimento de 20px na parte superior e inferior, e 30px nas laterais*/
+    margin: 20px 30px 20px 30px;/*Adiciona uma margem de 20px na parte superior e inferior, e 30px nas laterais*/
+    display: inline-block;/*Permite que o elemento seja tratado como um bloco, mas ainda possa ser exibido em linha com outros elementos*/
+    display: block;/*Faz com que o elemento ocupe toda a largura disponível e inicie em uma nova linha*/
+    display: inline;/*Faz com que o elemento seja exibido em linha, ou seja, ao lado de outros elementos, sem iniciar uma nova linha*/
+}
